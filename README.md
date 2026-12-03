@@ -1,6 +1,6 @@
 # jeopardy-data-scraping
 
-> Scrapes Wikipedia English article database and creates a Jeopardy factoids dataset via LLMs.
+> Scrapes Wikipedia English article database and creates a Jeopardy factoids dataset via LLMs. I did stuff here!
 
 ## Prerequisites
 
@@ -10,7 +10,7 @@
 
 ## Getting Started
 
-The following steps must be run in order. Got it!?
+The following steps must be run in order.
 
 ### 1. Dependency Installation
 
