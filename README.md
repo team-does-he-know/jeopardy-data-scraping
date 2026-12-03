@@ -16,6 +16,8 @@ The following steps must be run in order.
 
 Install the Python dependencies via the terminal:
 
+INSTALL ALL THE CHANGES!
+
 ```
 > pip3 install -e .
 ```
