@@ -10,7 +10,7 @@
 
 ## Getting Started
 
-The following steps must be run in order.
+The following steps must be run in order. Got it!?
 
 ### 1. Dependency Installation
 
